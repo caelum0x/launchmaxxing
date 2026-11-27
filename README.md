@@ -284,7 +284,7 @@ MIT, see [LICENSE](./LICENSE).
 
 ---
 
-Built by the team behind [Menivor](https://menivor.com) -- AI video
-creation for founders launching products. `launchmaxxing` is free and open
-source, built to scratch our own itch while shipping Menivor; Menivor is
-the paid product that funds it.
+Built by the team behind [Scribase](https://scribase.com/?ref=github-launchmaxxing)
+(auth, Postgres and email in one account) and
+[Rithub](https://rithub.dev/?ref=github-launchmaxxing) (the GitHub alternative).
+`launchmaxxing` is free and open source; we use it to launch our own products.
